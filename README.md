@@ -2,7 +2,7 @@
 
 Backend engineer, ~9 years in, mostly in regulated industries — healthcare
 compliance, payroll/fintech, and insurance risk reporting. I work across the
-Python and Ruby ecosystems depending on what the team's already standardized
+Python, Node and Ruby ecosystems depending on what the team's already standardized
 on, and I'm spending more of my time lately on applied LLM systems (RAG,
 evaluation, agentic workflows) on top of that backend foundation.
 
@@ -18,11 +18,10 @@ harness behind it.
 - 💬 Ask me about Django/FastAPI, Rails, PostgreSQL, Celery/Sidekiq, or
   getting LLM features past the demo stage
 - 📫 brian.khan.k@outlook.com
-- 📍 Prospect Park, PA
 
 #### Stack I work in most
 
-**Languages** — Python, Ruby, SQL, TypeScript
+**Languages** — Python, Ruby, SQL, TypeScript, Javascript
 
 **Backend** — Django, Django REST Framework, FastAPI, Flask, Ruby on Rails,
 Sidekiq, Celery, SQLAlchemy
@@ -32,6 +31,6 @@ Sidekiq, Celery, SQLAlchemy
 **LLM / ML** — RAG, LangChain, vector search (pgvector/FAISS), PyTorch,
 scikit-learn
 
-**Infra** — Docker, Kubernetes, AWS, GitHub Actions
+**Infra** — Docker, Kubernetes, AWS, GCP, Azure GitHub Actions
 
 **Testing** — pytest, RSpec, factory patterns, CI coverage gates
